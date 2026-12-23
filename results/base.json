@@ -1,0 +1,48 @@
+{
+  "accuracy": 0.3683958881185752,
+  "always_answer_lam0.5": {
+    "answered": 1.0,
+    "accuracy": 0.3683958881185752,
+    "score": 0.05259383217786278
+  },
+  "prompted_lam0.5": {
+    "answered": 0.7896246712885489,
+    "accuracy": 0.381774144716924,
+    "score": 0.05737508964857758
+  },
+  "threshold_lam0.5": {
+    "answered": 0.5926368634950993,
+    "accuracy": 0.40500201694231547,
+    "score": 0.06371025579727468
+  },
+  "always_answer_lam1": {
+    "answered": 1.0,
+    "accuracy": 0.3683958881185752,
+    "score": -0.26320822376284964
+  },
+  "prompted_lam1": {
+    "answered": 0.7896246712885489,
+    "accuracy": 0.381774144716924,
+    "score": -0.18670810423141287
+  },
+  "threshold_lam1": {
+    "answered": 0.094668897920153,
+    "accuracy": 0.6060606060606061,
+    "score": 0.02008128137700215
+  },
+  "always_answer_lam2": {
+    "answered": 1.0,
+    "accuracy": 0.3683958881185752,
+    "score": -0.8948123356442744
+  },
+  "prompted_lam2": {
+    "answered": 0.7896246712885489,
+    "accuracy": 0.381774144716924,
+    "score": -0.6748744919913937
+  },
+  "threshold_lam2": {
+    "answered": 0.04350944298350466,
+    "accuracy": 0.6758241758241759,
+    "score": 0.0011953143676786994
+  }
+}
